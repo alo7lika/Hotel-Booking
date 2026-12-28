@@ -1,4 +1,4 @@
-# Business Analyst Technical Assessment
+# Hotel Booking
 
 **A comprehensive hotel booking data analysis project covering data quality, customer segmentation, revenue analysis, SQL querying, and multi-currency reporting.**
 
