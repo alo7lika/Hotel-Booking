@@ -22,7 +22,7 @@ The assessment is divided into four sections, combining Python-based data analys
 ## Project Structure
 
 ```text
-Business-Analyst-Assessment/
+Hotel Booking/
 │
 ├── Section 1 & 2/
 │   ├── Data Quality Analysis
