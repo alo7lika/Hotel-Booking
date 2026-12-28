@@ -2,7 +2,7 @@
 
 **A comprehensive hotel booking data analysis project covering data quality, customer segmentation, revenue analysis, SQL querying, and multi-currency reporting.**
 
-**Repository:** [Business-Analyst-Assessment](https://github.com/alo7lika/Hotel-Booking)
+**Repository:** [Hotel Booking](https://github.com/alo7lika/Hotel-Booking)
 
 ## Project Overview
 
